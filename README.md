@@ -1,7 +1,7 @@
 # Inktells
 A web app for sharing the people's stories and novels.
 
-![Inktells home page](public/imgs/inktells.png)
+![Inktells home page](public/images/inktells.png)
 
 ## Tech stack
 React, Next.js, TypeScript, Tailwind CSS, Strapi, MobX, Git, deployed on Vercel
